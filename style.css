@@ -1,0 +1,257 @@
+.emergency-header {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  background-color: white;
+}
+
+.emergency-header h1 {
+  margin: 0 0 12px;
+  font-size: 1.25rem;
+}
+
+.call-link {
+  display: inline-block;
+  padding: 10px 14px;
+  border-radius: 8px;
+  background-color: #b42318;
+  color: white;
+  font-weight: bold;
+}
+
+fieldset {
+  margin: 0 0 20px;
+}
+
+legend {
+  font-weight: bold;
+}
+
+.choices {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 12px;
+  border: 1px solid #64748b;
+  border-radius: 999px;
+  background-color: white;
+  cursor: pointer;
+}
+
+.pill:has(input:checked) {
+  border-color: #1d4ed8;
+  background-color: #dbeafe;
+}
+.hospital-results .hospital-card,
+.no-match-message {
+  display: none;
+}
+
+main:has(input[name="area"]:checked):has(input[name="issue"]:checked)
+.choose-message {
+  display: none;
+}
+
+main:has(input[name="area"]:checked):has(input[name="issue"]:checked)
+.no-match-message {
+  display: block;
+}
+
+main:has(input[value="poranki"]:checked):has(input[value="eye"]:checked)
+#lv-prasad-tadigadapa {
+  display: block;
+}
+
+main:has(input[value="poranki"]:checked):has(input[value="eye"]:checked)
+#lv-prasad-tadigadapa ~ .no-match-message {
+  display: none;
+}
+#one-town-eye-search {
+  display: none;
+}
+
+main:has(input[name="area"][value="one-town"]:checked)
+    :is(#one-town-eye-search) {
+  /* The next rule also checks the issue before showing the link. */
+}
+
+main:has(input[name="area"][value="one-town"]:checked):has(input[name="issue"][value="eye"]:checked)
+#one-town-eye-search {
+  display: block;
+}
+
+main:has(input[name="area"][value="one-town"]:checked):has(input[name="issue"][value="eye"]:checked)
+.no-match-message {
+  display: none;
+}
+main:has(input[name="area"][value="poranki"]:checked):has(input[name="issue"][value="eye"]:checked),
+main:has(input[name="area"][value="one-town"]:checked):has(input[name="issue"][value="eye"]:checked) {
+  --map-fallback: none;
+}
+
+/* Every complete selection has a result, so hide the old message. */
+main:has(input[name="area"]:checked):has(input[name="issue"]:checked)
+.hospital-results .no-match-message {
+  display: none;
+}
+
+.hospital-card {
+  flex-direction: column;
+  gap: 10px;
+  padding: 14px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  background-color: white;
+}
+
+.hospital-card h3,
+.hospital-card p {
+  margin: 0;
+}
+
+.hospital-tags,
+.hospital-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.hospital-tags span {
+  padding: 4px 8px;
+  border-radius: 12px;
+  background-color: #e2e8f0;
+}
+
+.directions-link,
+.map-fallback a {
+  display: inline-block;
+  padding: 8px 12px;
+  border-radius: 8px;
+  color: #1e3a8a;
+  background-color: #dbeafe;
+}
+
+:focus-visible {
+  outline: 3px solid #1d4ed8;
+  outline-offset: 3px;
+}
+
+.map-fallback, .area-search, [data-issue] {
+  display: none;
+}
+
+main:has(input[name="area"]:checked):has(input[name="issue"]:checked) .map-fallback {
+  display: var(--map-fallback, block);
+}
+
+.area-search {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+/* Reveal the chosen area's search list and the chosen issue's link. */
+main:has(input[name="area"][value="mangalagiri"]:checked) [data-area="mangalagiri"],
+main:has(input[name="area"][value="tadepalle"]:checked) [data-area="tadepalle"],
+main:has(input[name="area"][value="nunna"]:checked) [data-area="nunna"],
+main:has(input[name="area"][value="ibrahimpatnam"]:checked) [data-area="ibrahimpatnam"],
+main:has(input[name="area"][value="suryaraopeta"]:checked) [data-area="suryaraopeta"],
+main:has(input[name="area"][value="prasadampadu"]:checked) [data-area="prasadampadu"],
+main:has(input[name="area"][value="ramvarappadu"]:checked) [data-area="ramvarappadu"],
+main:has(input[name="area"][value="enikepadu"]:checked) [data-area="enikepadu"],
+main:has(input[name="area"][value="nidamanuru"]:checked) [data-area="nidamanuru"],
+main:has(input[name="area"][value="gannavaram"]:checked) [data-area="gannavaram"],
+main:has(input[name="area"][value="benz-circle"]:checked) [data-area="benz-circle"],
+main:has(input[name="area"][value="gurunanak-colony"]:checked) [data-area="gurunanak-colony"],
+main:has(input[name="area"][value="autonagar"]:checked) [data-area="autonagar"],
+main:has(input[name="area"][value="kanuru"]:checked) [data-area="kanuru"],
+main:has(input[name="area"][value="poranki"]:checked) [data-area="poranki"],
+main:has(input[name="area"][value="kankipadu"]:checked) [data-area="kankipadu"],
+main:has(input[name="area"][value="tulluru"]:checked) [data-area="tulluru"],
+main:has(input[name="area"][value="amaravati"]:checked) [data-area="amaravati"],
+main:has(input[name="area"][value="undavalli"]:checked) [data-area="undavalli"],
+main:has(input[name="area"][value="satyanarayana-puram"]:checked) [data-area="satyanarayana-puram"],
+main:has(input[name="area"][value="one-town"]:checked) [data-area="one-town"],
+main:has(input[name="area"][value="bhavanipuram"]:checked) [data-area="bhavanipuram"] {
+  display: block;
+}
+
+main:has(input[name="issue"][value="cardiac"]:checked) [data-issue="cardiac"],
+main:has(input[name="issue"][value="trauma"]:checked) [data-issue="trauma"],
+main:has(input[name="issue"][value="pediatric-maternity"]:checked) [data-issue="pediatric-maternity"],
+main:has(input[name="issue"][value="general"]:checked) [data-issue="general"],
+main:has(input[name="issue"][value="eye"]:checked) [data-issue="eye"],
+main:has(input[name="issue"][value="dental"]:checked) [data-issue="dental"],
+main:has(input[name="issue"][value="skin"]:checked) [data-issue="skin"],
+main:has(input[name="issue"][value="multispecialty"]:checked) [data-issue="multispecialty"] {
+  display: block;
+}
+
+/* A card is hidden until a match sets its display value. */
+#aster-result { display: var(--aster-result, none); }
+#manipal-result { display: var(--manipal-result, none); }
+#aiims-result { display: var(--aiims-result, none); }
+#siddhartha-result { display: var(--siddhartha-result, none); }
+#rainbow-result { display: var(--rainbow-result, none); }
+#nagarjuna-result { display: var(--nagarjuna-result, none); }
+#apple-result { display: var(--apple-result, none); }
+#lvpei-result { display: var(--lvpei-result, none); }
+#partha-result { display: var(--partha-result, none); }
+#oliva-result { display: var(--oliva-result, none); }
+
+/* Preset assignments. Each rule can cover several areas and issues. */
+main:has(:is(input[name="area"][value="benz-circle"]:checked)):has(:is(input[name="issue"][value="cardiac"]:checked, input[name="issue"][value="trauma"]:checked, input[name="issue"][value="multispecialty"]:checked)) {
+  --aster-result: flex;
+  --map-fallback: none;
+}
+
+main:has(:is(input[name="area"][value="tadepalle"]:checked, input[name="area"][value="undavalli"]:checked)):has(:is(input[name="issue"][value="trauma"]:checked, input[name="issue"][value="general"]:checked)) {
+  --manipal-result: flex;
+  --map-fallback: none;
+}
+
+main:has(:is(input[name="area"][value="mangalagiri"]:checked)):has(:is(input[name="issue"][value="trauma"]:checked, input[name="issue"][value="general"]:checked)) {
+  --aiims-result: flex;
+  --map-fallback: none;
+}
+
+main:has(:is(input[name="area"][value="gannavaram"]:checked, input[name="area"][value="nidamanuru"]:checked, input[name="area"][value="enikepadu"]:checked)):has(:is(input[name="issue"][value="general"]:checked)) {
+  --siddhartha-result: flex;
+  --map-fallback: none;
+}
+
+main:has(:is(input[name="area"][value="gurunanak-colony"]:checked, input[name="area"][value="prasadampadu"]:checked, input[name="area"][value="ramvarappadu"]:checked, input[name="area"][value="benz-circle"]:checked, input[name="area"][value="enikepadu"]:checked)):has(:is(input[name="issue"][value="pediatric-maternity"]:checked)) {
+  --rainbow-result: flex;
+  --map-fallback: none;
+}
+
+main:has(:is(input[name="area"][value="kanuru"]:checked, input[name="area"][value="poranki"]:checked, input[name="area"][value="autonagar"]:checked)):has(:is(input[name="issue"][value="general"]:checked)) {
+  --nagarjuna-result: flex;
+  --map-fallback: none;
+}
+
+main:has(:is(input[name="area"][value="suryaraopeta"]:checked, input[name="area"][value="satyanarayana-puram"]:checked)):has(:is(input[name="issue"][value="multispecialty"]:checked)) {
+  --apple-result: flex;
+  --map-fallback: none;
+}
+
+main:has(:is(input[name="area"][value="kanuru"]:checked, input[name="area"][value="autonagar"]:checked, input[name="area"][value="kankipadu"]:checked)):has(:is(input[name="issue"][value="eye"]:checked)) {
+  --lvpei-result: flex;
+  --map-fallback: none;
+}
+
+main:has(:is(input[name="area"][value="kanuru"]:checked, input[name="area"][value="poranki"]:checked, input[name="area"][value="autonagar"]:checked)):has(:is(input[name="issue"][value="dental"]:checked)) {
+  --partha-result: flex;
+  --map-fallback: none;
+}
+
+main:has(:is(input[name="area"][value="gurunanak-colony"]:checked, input[name="area"][value="benz-circle"]:checked)):has(:is(input[name="issue"][value="skin"]:checked)) {
+  --oliva-result: flex;
+  --map-fallback: none;
+}

@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>Vijayawada hospital finder</title>
+        <link rel="stylesheet" href="reset.css">
+        <link rel="stylesheet" href="style.css">
+        <link rel="stylesheet" href="tokens.css">
+    </head>
+    <body>
+        <header class="emergency-header">
+  <h1>Greater Vijayawada Hospital Finder</h1>
+  <a class="call-link" href="tel:108">Call 108 for an ambulance</a>
+</header>
+        <main>
+             <h2>Find a hospital</h2>
+
+  <fieldset>
+    <legend>1. Choose your area</legend>
+   
+  <div class="choices">
+    <label class="pill"><input type="radio" name="area" value="mangalagiri"> Mangalagiri</label>
+    <label class="pill"><input type="radio" name="area" value="tadepalle"> Tadepalle</label>
+    <label class="pill"><input type="radio" name="area" value="nunna"> Nunna</label>
+    <label class="pill"><input type="radio" name="area" value="ibrahimpatnam"> Ibrahimpatnam</label>
+    <label class="pill"><input type="radio" name="area" value="suryaraopeta"> Suryaraopeta</label>
+    <label class="pill"><input type="radio" name="area" value="prasadampadu"> Prasadampadu</label>
+    <label class="pill"><input type="radio" name="area" value="ramvarappadu"> Ramvarappadu</label>
+    <label class="pill"><input type="radio" name="area" value="enikepadu"> Enikepadu</label>
+    <label class="pill"><input type="radio" name="area" value="nidamanuru"> Nidamanuru</label>
+    <label class="pill"><input type="radio" name="area" value="gannavaram"> Gannavaram</label>
+    <label class="pill"><input type="radio" name="area" value="benz-circle"> Benz Circle</label>
+    <label class="pill"><input type="radio" name="area" value="gurunanak-colony"> Gurunanak Colony</label>
+    <label class="pill"><input type="radio" name="area" value="autonagar"> Autonagar</label>
+    <label class="pill"><input type="radio" name="area" value="kanuru"> Kanuru</label>
+    <label class="pill"><input type="radio" name="area" value="poranki"> Poranki</label>
+    <label class="pill"><input type="radio" name="area" value="kankipadu"> Kankipadu</label>
+    <label class="pill"><input type="radio" name="area" value="tulluru"> Tulluru</label>
+    <label class="pill"><input type="radio" name="area" value="amaravati"> Amaravati</label>
+    <label class="pill"><input type="radio" name="area" value="undavalli"> Undavalli</label>
+    <label class="pill">
+  <input type="radio" name="area" value="satyanarayana-puram">
+  Satyanarayana Puram
+</label>
+
+<label class="pill">
+  <input type="radio" name="area" value="one-town">
+  One Town
+</label>
+
+<label class="pill">
+  <input type="radio" name="area" value="bhavanipuram">
+  Bhavanipuram
+</label>
+  </div>
+  </fieldset>
+
+  <fieldset>
+    <legend>2. Choose the medical issue</legend>
+
+    <div class="choices">
+      <label class="pill">
+        <input type="radio" name="issue" value="cardiac">
+        Cardiac
+      </label>
+
+      <label class="pill">
+        <input type="radio" name="issue" value="trauma">
+        Trauma / Accident
+      </label>
+
+      <label class="pill">
+        <input type="radio" name="issue" value="pediatric-maternity">
+        Pediatric / Maternity
+      </label>
+      <label class="pill">
+  <input type="radio" name="issue" value="eye">
+  Eye Care
+  <label class="pill"><input type="radio" name="issue" value="dental"> Dental Care</label>
+<label class="pill"><input type="radio" name="issue" value="skin"> Skin Care</label>
+<label class="pill"><input type="radio" name="issue" value="multispecialty"> Multispecialty Care</label>
+</label>
+
+      <label class="pill">
+        <input type="radio" name="issue" value="general">
+        General Emergency
+      </label>
+    </div>
+  </fieldset>
+  <section class="hospital-results">
+  <h2>Hospital result</h2>
+
+  <p class="choose-message">Choose an area and a medical issue.</p>
+
+  <article class="hospital-card" id="lv-prasad-tadigadapa">
+    <h3>L V Prasad Eye Institute</h3>
+    <p>Kode Venkatadri Chowdary Campus, Tadigadapa</p>
+    <p>Eye care · Nearby option for Poranki</p>
+
+    <div class="hospital-actions">
+      <a class="call-link" href="tel:+918663062002">Call hospital</a>
+      <a class="directions-link"
+         href="https://www.google.com/maps/dir/?api=1&amp;destination=LV+Prasad+Eye+Institute+Kode+Venkatadri+Chowdary+Campus+Tadigadapa&amp;dir_action=navigate">
+        Get directions
+      </a>
+    </div>
+  </article>
+
+ 
+  <p class="no-match-message">No facility is listed for this combination yet.</p>
+<p id="one-town-eye-search">
+  <a class="directions-link"
+     href="https://www.google.com/maps/search/?api=1&amp;query=eye+hospitals+near+One+Town+Vijayawada">
+    Find eye hospitals near One Town on Google Maps
+  </a>
+</p>
+<article hidden class="hospital-card" id="aster-result">
+  <h3>Aster Ramesh Hospital</h3>
+  <p>MG Road, Labbipet</p>
+  <div class="hospital-tags">
+    <span>Cardiology</span>
+    <span>Trauma care</span>
+    <span class="badge">Emergency contact · 24/7</span>
+  </div>
+  <div class="hospital-actions">
+    <a class="call-link" href="tel:+919848054321">Call emergency contact</a>
+    <a href="https://www.google.com/maps/dir/?api=1&amp;destination=Aster%20Ramesh%20Hospital%20MG%20Road%20Labbipet%20Vijayawada&amp;destination_place_id=ChIJmYSkMK_6NToRGSvkYYwPg1Y&amp;dir_action=navigate">Get directions</a>
+    <a href="https://www.asterhospitals.in/hospitals/aster-ramesh-vijayawada-mg-rd">Facility information</a>
+  </div>
+</article>
+
+<article hidden class="hospital-card" id="manipal-result">
+  <h3>Manipal Hospital</h3>
+  <p>Near Varadhi, Tadepalle</p>
+  <div class="hospital-tags">
+    <span>Accident and emergency care</span>
+    <span class="badge">24/7 ambulance service</span>
+  </div>
+  <div class="hospital-actions">
+    <a class="call-link" href="tel:+918662222111">Call emergency contact</a>
+    <a href="https://www.google.com/maps/dir/?api=1&amp;destination=Manipal%20Hospital%20Near%20Varadhi%20Tadepalle%20522501&amp;dir_action=navigate">Get directions</a>
+    <a href="https://www.manipalhospitals.com/specialities/accident-and-emergency-care/">Facility information</a>
+  </div>
+</article>
+
+<article hidden class="hospital-card" id="aiims-result">
+  <h3>AIIMS Mangalagiri</h3>
+  <p>Mangalagiri</p>
+  <div class="hospital-tags">
+    <span>Emergency and trauma care</span>
+  </div>
+  <div class="hospital-actions">
+    <a class="call-link" href="tel:+918645280021">Call reception</a>
+    <a href="https://www.google.com/maps/dir/?api=1&amp;destination=AIIMS%20Mangalagiri%20Andhra%20Pradesh&amp;dir_action=navigate">Get directions</a>
+    <a href="https://www.aiimsmangalagiri.edu.in/patient/">Facility information</a>
+  </div>
+</article>
+
+<article hidden class="hospital-card" id="siddhartha-result">
+  <h3>Dr. Pinnamaneni Siddhartha Hospital</h3>
+  <p>Chinna Avutapalli, Gannavaram Mandal</p>
+  <div class="hospital-tags">
+    <span>General emergency</span>
+    <span class="badge">24/7 emergency services</span>
+  </div>
+  <div class="hospital-actions">
+    <a class="call-link" href="tel:+918676257311">Call hospital</a>
+    <a href="https://www.google.com/maps/dir/?api=1&amp;destination=Dr%20Pinnamaneni%20Siddhartha%20Hospital%20Chinna%20Avutapalli&amp;dir_action=navigate">Get directions</a>
+    <a href="https://psims.edu.in/contact">Facility information</a>
+  </div>
+</article>
+
+<article hidden class="hospital-card" id="rainbow-result">
+  <h3>Rainbow Children’s Hospital &amp; BirthRight</h3>
+  <p>Currency Nagar, Vijayawada</p>
+  <div class="hospital-tags">
+    <span>Pediatric and maternity care</span>
+  </div>
+  <div class="hospital-actions">
+    <a href="https://www.google.com/maps/dir/?api=1&amp;destination=Rainbow%20Childrens%20Hospital%20BirthRight%20Currency%20Nagar%20Vijayawada&amp;dir_action=navigate">Get directions</a>
+    <a href="https://www.rainbowhospitals.in/our-centre-detail/vijayawada">Facility information</a>
+  </div>
+</article>
+
+<article hidden class="hospital-card" id="nagarjuna-result">
+  <h3>Nagarjuna Hospitals</h3>
+  <p>Kanuru, Vijayawada</p>
+  <div class="hospital-tags">
+    <span>General emergency</span>
+    <span class="badge">24/7 emergency services</span>
+  </div>
+  <div class="hospital-actions">
+    <a class="call-link" href="tel:+919963414242">Call hospital enquiries</a>
+    <a href="https://www.google.com/maps/dir/?api=1&amp;destination=Nagarjuna%20Hospitals%20Kanuru%20Vijayawada&amp;dir_action=navigate">Get directions</a>
+    <a href="https://www.nagarjunahospitals.com/contact">Facility information</a>
+  </div>
+</article>
+
+<article hidden class="hospital-card" id="apple-result">
+  <h3>Apple Hospitals</h3>
+  <p>Nakkal Road, Suryaraopeta</p>
+  <div class="hospital-tags">
+    <span>General medicine</span>
+    <span>Multiple specialties</span>
+  </div>
+  <div class="hospital-actions">
+    <a href="https://www.google.com/maps/dir/?api=1&amp;destination=Apple%20Hospitals%20Nakkal%20Road%20Suryaraopeta%20Vijayawada&amp;dir_action=navigate">Get directions</a>
+    <a href="https://dme.ap.nic.in/leftmenu_pages/ma_menu/ma/Recognizedhosolist.pdf#page=72">Facility information</a>
+  </div>
+</article>
+
+<article hidden class="hospital-card" id="lvpei-result">
+  <h3>L V Prasad Eye Institute</h3>
+  <p>Kode Venkatadri Chowdary Campus, Tadigadapa</p>
+  <div class="hospital-tags">
+    <span>Eye care</span>
+  </div>
+  <div class="hospital-actions">
+    <a class="call-link" href="tel:+918663062002">Call hospital</a>
+    <a href="https://www.google.com/maps/dir/?api=1&amp;destination=LV%20Prasad%20Eye%20Institute%20Kode%20Venkatadri%20Chowdary%20Campus%20Tadigadapa&amp;dir_action=navigate">Get directions</a>
+    <a href="https://www.lvpei.org/assets/images/services/icare/LVPEI_Secondary_Centre_Addresses_Booklet_English_Version_29thjan.pdf#page=3">Facility information</a>
+  </div>
+</article>
+
+<article hidden class="hospital-card" id="partha-result">
+  <h3>Partha Dental</h3>
+  <p>Near Times Hospital, Kanuru</p>
+  <div class="hospital-tags">
+    <span>Dental care</span>
+  </div>
+  <div class="hospital-actions">
+    <a class="call-link" href="tel:+918019550000">Call clinic</a>
+    <a href="https://www.google.com/maps/dir/?api=1&amp;destination=Partha%20Dental%20Near%20Times%20Hospital%20Kanuru%20Vijayawada&amp;dir_action=navigate">Get directions</a>
+    <a href="https://parthadental.com/dental-skin-hair-clinic-vijayawada-kanuru/">Facility information</a>
+  </div>
+</article>
+
+<article hidden class="hospital-card" id="oliva-result">
+  <h3>Oliva Skin &amp; Hair Clinic</h3>
+  <p>Guru Nanak Colony Road, Patamata</p>
+  <div class="hospital-tags">
+    <span>Skin care</span>
+  </div>
+  <div class="hospital-actions">
+    <a class="call-link" href="tel:+918297882978">Call for appointments</a>
+    <a href="https://www.google.com/maps/dir/?api=1&amp;destination=Oliva%20Skin%20and%20Hair%20Clinic%20Guru%20Nanak%20Colony%20Road%20Patamata%20Vijayawada&amp;dir_action=navigate">Get directions</a>
+    <a href="https://www.olivaclinic.com/contact-us/">Facility information</a>
+  </div>
+</article>
+
+<div hidden class="map-fallback">
+  <p>Search for a facility in your selected area or nearby.</p>
+  <ul hidden class="area-search" data-area="mangalagiri" aria-label="Google Maps search options">
+    <li hidden data-issue="cardiac"><a href="https://www.google.com/maps/search/?api=1&amp;query=cardiology%20hospital%20near%20Mangalagiri%2C%20Vijayawada%20region%2C%20Andhra%20Pradesh">Search Google Maps for Heart / Cardiac near Mangalagiri</a></li>
+    <li hidden data-issue="pediatric-maternity"><a href="https://www.google.com/maps/search/?api=1&amp;query=pediatric%20and%20maternity%20hospital%20near%20Mangalagiri%2C%20Vijayawada%20region%2C%20Andhra%20Pradesh">Search Google Maps for Pediatric / Maternity near Mangalagiri</a></li>
+    <li hidden data-issue="eye"><a href="https://www.google.com/maps/search/?api=1&amp;query=eye%20hospital%20near%20Mangalagiri%2C%20Vijayawada%20region%2C%20Andhra%20Pradesh">Search Google Maps for Eye Care near Mangalagiri</a></li>
+    <li hidden data-issue="dental"><a href="https://www.google.com/maps/search/?api=1&amp;query=dental%20clinic%20near%20Mangalagiri%2C%20Vijayawada%20region%2C%20Andhra%20Pradesh">Search Google Maps for Dental Care near Mangalagiri</a></li>
+    <li hidden data-issue="skin"><a href="https://www.google.com/maps/search/?api=1&amp;query=dermatology%20clinic%20near%20Mangalagiri%2C%20Vijayawada%20region%2C%20Andhra%20Pradesh">Search Google Maps for Skin Care near Mangalagiri</a></li>
+    <li hidden data-issue="multispecialty"><a href="https://www.google.com/maps/search/?api=1&amp;query=multispecialty%20hospital%20near%20Mangalagiri%2C%20Vijayawada%20region%2C%20Andhra%20Pradesh">Search Google Maps for Multispecialty Care near Mangalagiri</a></li>
+  </ul>
+  <ul hidden class="area-search" data-area="tadepalle" aria-label="Google Maps search options">
+    <li hidden data-issue="cardiac"><a href="https://www.google.com/maps/search/?api=1&amp;query=cardiology%20hospital%20near%20Tadepalle%2C%20Vijayawada%20region%2C%20Andhra%20Pradesh">Search Google Maps for Heart / Cardiac near Tadepalle</a></li>
+    <li hidden data-issue="pediatric-maternity"><a href="https://www.google.com/maps/search/?api=1&amp;query=pediatric%20and%20maternity%20hospital%20near%20Tadepalle%2C%20Vijayawada%20region%2C%20Andhra%20Pradesh">Search Google Maps for Pediatric / Maternity near Tadepalle</a></li>
+    <li hidden data-issue="eye"><a href="https://www.google.com/maps/search/?api=1&amp;query=eye%20hospital%20near%20Tadepalle%2C%20Vijayawada%20region%2C%20Andhra%20Pradesh">Search Google Maps for Eye Care near Tadepalle</a></li>
+    <li hidden data-issue="dental"><a href="https://www.google.com/maps/search/?api=1&amp;query=dental%20clinic%20near%20Tadepalle%2C%20Vijayawada%20region%2C%20Andhra%20Pradesh">Search Google Maps for Dental Care near Tadepalle</a></li>
+    <li hidden data-issue="skin"><a href="https://www.google.com/maps/search/?api=1&amp;query=dermatology%20clinic%20near%20Tadepalle%2C%20Vijayawada%20region%2C%20Andhra%20Pradesh">Search Google Maps for Skin Care near Tadepalle</a></li>
+    <li hidden data-issue="multispecialty"><a href="https://www.google.com/maps/search/?api=1&amp;query=multispecialty%20hospital%20near%20Tadepalle%2C%20Vijayawada%20region%2C%20Andhra%20Pradesh">Search Google Maps for Multispecialty Care near Tadepalle</a></li>
+  </ul>
+  <ul hidden class="area-search" data-area="nunna" aria-label="Google Maps search options">
+    <li hidden data-issue="cardiac"><a href="https://www.google.com/maps/search/?api=1&amp;query=cardiology%20hospital%20near%20Nunna%2C%20Vijayawada%20region%2C%20Andhra%20Pradesh">Search Google Maps for Heart / Cardiac near Nunna</a></li>
+    <li hidden data-issue="trauma"><a href="https://www.google.com/maps/search/?api=1&amp;query=hospital%20emergency%20trauma%20department%20near%20Nunna%2C%20Vijayawada%20region%2C%20Andhra%20Pradesh">Search Google Maps for Trauma / Accident near Nunna</a></li>
+    <li hidden data-issue="pediatric-maternity"><a href="https://www.google.com/maps/search/?api=1&amp;query=pediatric%20and%20maternity%20hospital%20near%20Nunna%2C%20Vijayawada%20region%2C%20Andhra%20Pradesh">Search Google Maps for Pediatric / Maternity near Nunna</a></li>
+    <li hidden data-issue="general"><a href="https://www.google.com/maps/search/?api=1&amp;query=hospital%20emergency%20department%20near%20Nunna%2C%20Vijayawada%20region%2C%20Andhra%20Pradesh">Search Google Maps for General Emergency near Nunna</a></li>
+    <li hidden data-issue="eye"><a href="https://www.google.com/maps/search/?api=1&amp;query=eye%20hospital%20near%20Nunna%2C%20Vijayawada%20region%2C%20Andhra%20Pradesh">Search Google Maps for Eye Care near Nunna</a></li>
+    <li hidden data-issue="dental"><a href="https://www.google.com/maps/search/?api=1&amp;query=dental%20clinic%20near%20Nunna%2C%20Vijayawada%20region%2C%20Andhra%20Pradesh">Search Google Maps for Dental Care near Nunna</a></li>
+    <li hidden data-issue="skin"><a href="https://www.google.com/maps/search/?api=1&amp;query=dermatology%20clinic%20near%20Nunna%2C%20Vijayawada%20region%2C%20Andhra%20Pradesh">Search Google Maps for Skin Care near Nunna</a></li>
+    <li hidden data-issue="multispecialty"><a href="https://www.google.com/maps/search/?api=1&amp;query=multispecialty%20hospital%20near%20Nunna%2C%20Vijayawada%20region%2C%20Andhra%20Pradesh">Search Google Maps for Multispecialty Care near Nunna</a></li>
+  </ul>
+  <ul hidden class="area-search" data-area="ibrahimpatnam" aria-label="Google Maps search options">
+    <li hidden data-issue="cardiac"><a href="https://www.google.com/maps/search/?api=1&amp;query=cardiology%20hospital%20near%20Ibrahimpatnam%2C%20Vijayawada%20region%2C%20Andhra%20Pradesh">Search Google Maps for Heart / Cardiac near Ibrahimpatnam</a></li>
+    <li hidden data-issue="trauma"><a href="https://www.google.com/maps/search/?api=1&amp;query=hospital%20emergency%20trauma%20department%20near%20Ibrahimpatnam%2C%20Vijayawada%20region%2C%20Andhra%20Pradesh">Search Google Maps for Trauma / Accident near Ibrahimpatnam</a></li>
+    <li hidden data-issue="pediatric-maternity"><a href="https://www.google.com/maps/search/?api=1&amp;query=pediatric%20and%20maternity%20hospital%20near%20Ibrahimpatnam%2C%20Vijayawada%20region%2C%20Andhra%20Pradesh">Search Google Maps for Pediatric / Maternity near Ibrahimpatnam</a></li>
+    <li hidden data-issue="general"><a href="https://www.google.com/maps/search/?api=1&amp;query=hospital%20emergency%20department%20near%20Ibrahimpatnam%2C%20Vijayawada%20region%2C%20Andhra%20Pradesh">Search Google Maps for General Emergency near Ibrahimpatnam</a></li>
+    <li hidden data-issue="eye"><a href="https://www.google.com/maps/search/?api=1&amp;query=eye%20hospital%20near%20Ibrahimpatnam%2C%20Vijayawada%20region%2C%20Andhra%20Pradesh">Search Google Maps for Eye Care near Ibrahimpatnam</a></li>
+    <li hidden data-issue="dental"><a href="https://www.google.com/maps/search/?api=1&amp;query=dental%20clinic%20near%20Ibrahimpatnam%2C%20Vijayawada%20region%2C%20Andhra%20Pradesh">Search Google Maps for Dental Care near Ibrahimpatnam</a></li>
+    <li hidden data-issue="skin"><a href="https://www.google.com/maps/search/?api=1&amp;query=dermatology%20clinic%20near%20Ibrahimpatnam%2C%20Vijayawada%20region%2C%20Andhra%20Pradesh">Search Google Maps for Skin Care near Ibrahimpatnam</a></li>
+    <li hidden data-issue="multispecialty"><a href="https://www.google.com/maps/search/?api=1&amp;query=multispecialty%20hospital%20near%20Ibrahimpatnam%2C%20Vijayawada%20region%2C%20Andhra%20Pradesh">Search Google Maps for Multispecialty Care near Ibrahimpatnam</a></li>
+  </ul>
+  <ul hidden class="area-search" data-area="suryaraopeta" aria-label="Google Maps search options">
+    <li hidden data-issue="cardiac"><a href="https://www.google.com/maps/search/?api=1&amp;query=cardiology%20hospital%20near%20Suryaraopeta%2C%20Vijayawada%20region%2C%20Andhra%20Pradesh">Search Google Maps for Heart / Cardiac near Suryaraopeta</a></li>
+    <li hidden data-issue="trauma"><a href="https://www.google.com/maps/search/?api=1&amp;query=hospital%20emergency%20trauma%20department%20near%20Suryaraopeta%2C%20Vijayawada%20region%2C%20Andhra%20Pradesh">Search Google Maps for Trauma / Accident near Suryaraopeta</a></li>
+    <li hidden data-issue="pediatric-maternity"><a href="https://www.google.com/maps/search/?api=1&amp;query=pediatric%20and%20maternity%20hospital%20near%20Suryaraopeta%2C%20Vijayawada%20region%2C%20Andhra%20Pradesh">Search Google Maps for Pediatric / Maternity near Suryaraopeta</a></li>
+    <li hidden data-issue="general"><a href="https://www.google.com/maps/search/?api=1&amp;query=hospital%20emergency%20department%20near%20Suryaraopeta%2C%20Vijayawada%20region%2C%20Andhra%20Pradesh">Search Google Maps for General Emergency near Suryaraopeta</a></li>
+    <li hidden data-issue="eye"><a href="https://www.google.com/maps/search/?api=1&amp;query=eye%20hospital%20near%20Suryaraopeta%2C%20Vijayawada%20region%2C%20Andhra%20Pradesh">Search Google Maps for Eye Care near Suryaraopeta</a></li>
+    <li hidden data-issue="dental"><a href="https://www.google.com/maps/search/?api=1&amp;query=dental%20clinic%20near%20Suryaraopeta%2C%20Vijayawada%20region%2C%20Andhra%20Pradesh">Search Google Maps for Dental Care near Suryaraopeta</a></li>
+    <li hidden data-issue="skin"><a href="https://www.google.com/maps/search/?api=1&amp;query=dermatology%20clinic%20near%20Suryaraopeta%2C%20Vijayawada%20region%2C%20Andhra%20Pradesh">Search Google Maps for Skin Care near Suryaraopeta</a></li>
+  </ul>
+  <ul hidden class="area-search" data-area="prasadampadu" aria-label="Google Maps search options">
+    <li hidden data-issue="cardiac"><a href="https://www.google.com/maps/search/?api=1&amp;query=cardiology%20hospital%20near%20Prasadampadu%2C%20Vijayawada%20region%2C%20Andhra%20Pradesh">Search Google Maps for Heart / Cardiac near Prasadampadu</a></li>
+    <li hidden data-issue="trauma"><a href="https://www.google.com/maps/search/?api=1&amp;query=hospital%20emergency%20trauma%20department%20near%20Prasadampadu%2C%20Vijayawada%20region%2C%20Andhra%20Pradesh">Search Google Maps for Trauma / Accident near Prasadampadu</a></li>
+    <li hidden data-issue="general"><a href="https://www.google.com/maps/search/?api=1&amp;query=hospital%20emergency%20department%20near%20Prasadampadu%2C%20Vijayawada%20region%2C%20Andhra%20Pradesh">Search Google Maps for General Emergency near Prasadampadu</a></li>
+    <li hidden data-issue="eye"><a href="https://www.google.com/maps/search/?api=1&amp;query=eye%20hospital%20near%20Prasadampadu%2C%20Vijayawada%20region%2C%20Andhra%20Pradesh">Search Google Maps for Eye Care near Prasadampadu</a></li>
+    <li hidden data-issue="dental"><a href="https://www.google.com/maps/search/?api=1&amp;query=dental%20clinic%20near%20Prasadampadu%2C%20Vijayawada%20region%2C%20Andhra%20Pradesh">Search Google Maps for Dental Care near Prasadampadu</a></li>
+    <li hidden data-issue="skin"><a href="https://www.google.com/maps/search/?api=1&amp;query=dermatology%20clinic%20near%20Prasadampadu%2C%20Vijayawada%20region%2C%20Andhra%20Pradesh">Search Google Maps for Skin Care near Prasadampadu</a></li>
+    <li hidden data-issue="multispecialty"><a href="https://www.google.com/maps/search/?api=1&amp;query=multispecialty%20hospital%20near%20Prasadampadu%2C%20Vijayawada%20region%2C%20Andhra%20Pradesh">Search Google Maps for Multispecialty Care near Prasadampadu</a></li>
+  </ul>
+  <ul hidden class="area-search" data-area="ramvarappadu" aria-label="Google Maps search options">
+    <li hidden data-issue="cardiac"><a href="https://www.google.com/maps/search/?api=1&amp;query=cardiology%20hospital%20near%20Ramvarappadu%2C%20Vijayawada%20region%2C%20Andhra%20Pradesh">Search Google Maps for Heart / Cardiac near Ramvarappadu</a></li>
+    <li hidden data-issue="trauma"><a href="https://www.google.com/maps/search/?api=1&amp;query=hospital%20emergency%20trauma%20department%20near%20Ramvarappadu%2C%20Vijayawada%20region%2C%20Andhra%20Pradesh">Search Google Maps for Trauma / Accident near Ramvarappadu</a></li>
+    <li hidden data-issue="general"><a href="https://www.google.com/maps/search/?api=1&amp;query=hospital%20emergency%20department%20near%20Ramvarappadu%2C%20Vijayawada%20region%2C%20Andhra%20Pradesh">Search Google Maps for General Emergency near Ramvarappadu</a></li>
+    <li hidden data-issue="eye"><a href="https://www.google.com/maps/search/?api=1&amp;query=eye%20hospital%20near%20Ramvarappadu%2C%20Vijayawada%20region%2C%20Andhra%20Pradesh">Search Google Maps for Eye Care near Ramvarappadu</a></li>
+    <li hidden data-issue="dental"><a href="https://www.google.com/maps/search/?api=1&amp;query=dental%20clinic%20near%20Ramvarappadu%2C%20Vijayawada%20region%2C%20Andhra%20Pradesh">Search Google Maps for Dental Care near Ramvarappadu</a></li>
+    <li hidden data-issue="skin"><a href="https://www.google.com/maps/search/?api=1&amp;query=dermatology%20clinic%20near%20Ramvarappadu%2C%20Vijayawada%20region%2C%20Andhra%20Pradesh">Search Google Maps for Skin Care near Ramvarappadu</a></li>
+    <li hidden data-issue="multispecialty"><a href="https://www.google.com/maps/search/?api=1&amp;query=multispecialty%20hospital%20near%20Ramvarappadu%2C%20Vijayawada%20region%2C%20Andhra%20Pradesh">Search Google Maps for Multispecialty Care near Ramvarappadu</a></li>
+  </ul>
+  <ul hidden class="area-search" data-area="enikepadu" aria-label="Google Maps search options">
+    <li hidden data-issue="cardiac"><a href="https://www.google.com/maps/search/?api=1&amp;query=cardiology%20hospital%20near%20Enikepadu%2C%20Vijayawada%20region%2C%20Andhra%20Pradesh">Search Google Maps for Heart / Cardiac near Enikepadu</a></li>
+    <li hidden data-issue="trauma"><a href="https://www.google.com/maps/search/?api=1&amp;query=hospital%20emergency%20trauma%20department%20near%20Enikepadu%2C%20Vijayawada%20region%2C%20Andhra%20Pradesh">Search Google Maps for Trauma / Accident near Enikepadu</a></li>
+    <li hidden data-issue="eye"><a href="https://www.google.com/maps/search/?api=1&amp;query=eye%20hospital%20near%20Enikepadu%2C%20Vijayawada%20region%2C%20Andhra%20Pradesh">Search Google Maps for Eye Care near Enikepadu</a></li>
+    <li hidden data-issue="dental"><a href="https://www.google.com/maps/search/?api=1&amp;query=dental%20clinic%20near%20Enikepadu%2C%20Vijayawada%20region%2C%20Andhra%20Pradesh">Search Google Maps for Dental Care near Enikepadu</a></li>
+    <li hidden data-issue="skin"><a href="https://www.google.com/maps/search/?api=1&amp;query=dermatology%20clinic%20near%20Enikepadu%2C%20Vijayawada%20region%2C%20Andhra%20Pradesh">Search Google Maps for Skin Care near Enikepadu</a></li>
+    <li hidden data-issue="multispecialty"><a href="https://www.google.com/maps/search/?api=1&amp;query=multispecialty%20hospital%20near%20Enikepadu%2C%20Vijayawada%20region%2C%20Andhra%20Pradesh">Search Google Maps for Multispecialty Care near Enikepadu</a></li>
+  </ul>
+  <ul hidden class="area-search" data-area="nidamanuru" aria-label="Google Maps search options">
+    <li hidden data-issue="cardiac"><a href="https://www.google.com/maps/search/?api=1&amp;query=cardiology%20hospital%20near%20Nidamanuru%2C%20Vijayawada%20region%2C%20Andhra%20Pradesh">Search Google Maps for Heart / Cardiac near Nidamanuru</a></li>
+    <li hidden data-issue="trauma"><a href="https://www.google.com/maps/search/?api=1&amp;query=hospital%20emergency%20trauma%20department%20near%20Nidamanuru%2C%20Vijayawada%20region%2C%20Andhra%20Pradesh">Search Google Maps for Trauma / Accident near Nidamanuru</a></li>
+    <li hidden data-issue="pediatric-maternity"><a href="https://www.google.com/maps/search/?api=1&amp;query=pediatric%20and%20maternity%20hospital%20near%20Nidamanuru%2C%20Vijayawada%20region%2C%20Andhra%20Pradesh">Search Google Maps for Pediatric / Maternity near Nidamanuru</a></li>
+    <li hidden data-issue="eye"><a href="https://www.google.com/maps/search/?api=1&amp;query=eye%20hospital%20near%20Nidamanuru%2C%20Vijayawada%20region%2C%20Andhra%20Pradesh">Search Google Maps for Eye Care near Nidamanuru</a></li>
+    <li hidden data-issue="dental"><a href="https://www.google.com/maps/search/?api=1&amp;query=dental%20clinic%20near%20Nidamanuru%2C%20Vijayawada%20region%2C%20Andhra%20Pradesh">Search Google Maps for Dental Care near Nidamanuru</a></li>
+    <li hidden data-issue="skin"><a href="https://www.google.com/maps/search/?api=1&amp;query=dermatology%20clinic%20near%20Nidamanuru%2C%20Vijayawada%20region%2C%20Andhra%20Pradesh">Search Google Maps for Skin Care near Nidamanuru</a></li>
+    <li hidden data-issue="multispecialty"><a href="https://www.google.com/maps/search/?api=1&amp;query=multispecialty%20hospital%20near%20Nidamanuru%2C%20Vijayawada%20region%2C%20Andhra%20Pradesh">Search Google Maps for Multispecialty Care near Nidamanuru</a></li>
+  </ul>
+  <ul hidden class="area-search" data-area="gannavaram" aria-label="Google Maps search options">
+    <li hidden data-issue="cardiac"><a href="https://www.google.com/maps/search/?api=1&amp;query=cardiology%20hospital%20near%20Gannavaram%2C%20Vijayawada%20region%2C%20Andhra%20Pradesh">Search Google Maps for Heart / Cardiac near Gannavaram</a></li>
+    <li hidden data-issue="trauma"><a href="https://www.google.com/maps/search/?api=1&amp;query=hospital%20emergency%20trauma%20department%20near%20Gannavaram%2C%20Vijayawada%20region%2C%20Andhra%20Pradesh">Search Google Maps for Trauma / Accident near Gannavaram</a></li>
+    <li hidden data-issue="pediatric-maternity"><a href="https://www.google.com/maps/search/?api=1&amp;query=pediatric%20and%20maternity%20hospital%20near%20Gannavaram%2C%20Vijayawada%20region%2C%20Andhra%20Pradesh">Search Google Maps for Pediatric / Maternity near Gannavaram</a></li>
+    <li hidden data-issue="eye"><a href="https://www.google.com/maps/search/?api=1&amp;query=eye%20hospital%20near%20Gannavaram%2C%20Vijayawada%20region%2C%20Andhra%20Pradesh">Search Google Maps for Eye Care near Gannavaram</a></li>
+    <li hidden data-issue="dental"><a href="https://www.google.com/maps/search/?api=1&amp;query=dental%20clinic%20near%20Gannavaram%2C%20Vijayawada%20region%2C%20Andhra%20Pradesh">Search Google Maps for Dental Care near Gannavaram</a></li>
+    <li hidden data-issue="skin"><a href="https://www.google.com/maps/search/?api=1&amp;query=dermatology%20clinic%20near%20Gannavaram%2C%20Vijayawada%20region%2C%20Andhra%20Pradesh">Search Google Maps for Skin Care near Gannavaram</a></li>
+    <li hidden data-issue="multispecialty"><a href="https://www.google.com/maps/search/?api=1&amp;query=multispecialty%20hospital%20near%20Gannavaram%2C%20Vijayawada%20region%2C%20Andhra%20Pradesh">Search Google Maps for Multispecialty Care near Gannavaram</a></li>
+  </ul>
+  <ul hidden class="area-search" data-area="benz-circle" aria-label="Google Maps search options">
+    <li hidden data-issue="general"><a href="https://www.google.com/maps/search/?api=1&amp;query=hospital%20emergency%20department%20near%20Benz%20Circle%2C%20Vijayawada%20region%2C%20Andhra%20Pradesh">Search Google Maps for General Emergency near Benz Circle</a></li>
+    <li hidden data-issue="eye"><a href="https://www.google.com/maps/search/?api=1&amp;query=eye%20hospital%20near%20Benz%20Circle%2C%20Vijayawada%20region%2C%20Andhra%20Pradesh">Search Google Maps for Eye Care near Benz Circle</a></li>
+    <li hidden data-issue="dental"><a href="https://www.google.com/maps/search/?api=1&amp;query=dental%20clinic%20near%20Benz%20Circle%2C%20Vijayawada%20region%2C%20Andhra%20Pradesh">Search Google Maps for Dental Care near Benz Circle</a></li>
+  </ul>
+  <ul hidden class="area-search" data-area="gurunanak-colony" aria-label="Google Maps search options">
+    <li hidden data-issue="cardiac"><a href="https://www.google.com/maps/search/?api=1&amp;query=cardiology%20hospital%20near%20Gurunanak%20Colony%2C%20Vijayawada%20region%2C%20Andhra%20Pradesh">Search Google Maps for Heart / Cardiac near Gurunanak Colony</a></li>
+    <li hidden data-issue="trauma"><a href="https://www.google.com/maps/search/?api=1&amp;query=hospital%20emergency%20trauma%20department%20near%20Gurunanak%20Colony%2C%20Vijayawada%20region%2C%20Andhra%20Pradesh">Search Google Maps for Trauma / Accident near Gurunanak Colony</a></li>
+    <li hidden data-issue="general"><a href="https://www.google.com/maps/search/?api=1&amp;query=hospital%20emergency%20department%20near%20Gurunanak%20Colony%2C%20Vijayawada%20region%2C%20Andhra%20Pradesh">Search Google Maps for General Emergency near Gurunanak Colony</a></li>
+    <li hidden data-issue="eye"><a href="https://www.google.com/maps/search/?api=1&amp;query=eye%20hospital%20near%20Gurunanak%20Colony%2C%20Vijayawada%20region%2C%20Andhra%20Pradesh">Search Google Maps for Eye Care near Gurunanak Colony</a></li>
+    <li hidden data-issue="dental"><a href="https://www.google.com/maps/search/?api=1&amp;query=dental%20clinic%20near%20Gurunanak%20Colony%2C%20Vijayawada%20region%2C%20Andhra%20Pradesh">Search Google Maps for Dental Care near Gurunanak Colony</a></li>
+    <li hidden data-issue="multispecialty"><a href="https://www.google.com/maps/search/?api=1&amp;query=multispecialty%20hospital%20near%20Gurunanak%20Colony%2C%20Vijayawada%20region%2C%20Andhra%20Pradesh">Search Google Maps for Multispecialty Care near Gurunanak Colony</a></li>
+  </ul>
+  <ul hidden class="area-search" data-area="autonagar" aria-label="Google Maps search options">
+    <li hidden data-issue="cardiac"><a href="https://www.google.com/maps/search/?api=1&amp;query=cardiology%20hospital%20near%20Autonagar%2C%20Vijayawada%20region%2C%20Andhra%20Pradesh">Search Google Maps for Heart / Cardiac near Autonagar</a></li>
+    <li hidden data-issue="trauma"><a href="https://www.google.com/maps/search/?api=1&amp;query=hospital%20emergency%20trauma%20department%20near%20Autonagar%2C%20Vijayawada%20region%2C%20Andhra%20Pradesh">Search Google Maps for Trauma / Accident near Autonagar</a></li>
+    <li hidden data-issue="pediatric-maternity"><a href="https://www.google.com/maps/search/?api=1&amp;query=pediatric%20and%20maternity%20hospital%20near%20Autonagar%2C%20Vijayawada%20region%2C%20Andhra%20Pradesh">Search Google Maps for Pediatric / Maternity near Autonagar</a></li>
+    <li hidden data-issue="skin"><a href="https://www.google.com/maps/search/?api=1&amp;query=dermatology%20clinic%20near%20Autonagar%2C%20Vijayawada%20region%2C%20Andhra%20Pradesh">Search Google Maps for Skin Care near Autonagar</a></li>
+    <li hidden data-issue="multispecialty"><a href="https://www.google.com/maps/search/?api=1&amp;query=multispecialty%20hospital%20near%20Autonagar%2C%20Vijayawada%20region%2C%20Andhra%20Pradesh">Search Google Maps for Multispecialty Care near Autonagar</a></li>
+  </ul>
+  <ul hidden class="area-search" data-area="kanuru" aria-label="Google Maps search options">
+    <li hidden data-issue="cardiac"><a href="https://www.google.com/maps/search/?api=1&amp;query=cardiology%20hospital%20near%20Kanuru%2C%20Vijayawada%20region%2C%20Andhra%20Pradesh">Search Google Maps for Heart / Cardiac near Kanuru</a></li>
+    <li hidden data-issue="trauma"><a href="https://www.google.com/maps/search/?api=1&amp;query=hospital%20emergency%20trauma%20department%20near%20Kanuru%2C%20Vijayawada%20region%2C%20Andhra%20Pradesh">Search Google Maps for Trauma / Accident near Kanuru</a></li>
+    <li hidden data-issue="pediatric-maternity"><a href="https://www.google.com/maps/search/?api=1&amp;query=pediatric%20and%20maternity%20hospital%20near%20Kanuru%2C%20Vijayawada%20region%2C%20Andhra%20Pradesh">Search Google Maps for Pediatric / Maternity near Kanuru</a></li>
+    <li hidden data-issue="skin"><a href="https://www.google.com/maps/search/?api=1&amp;query=dermatology%20clinic%20near%20Kanuru%2C%20Vijayawada%20region%2C%20Andhra%20Pradesh">Search Google Maps for Skin Care near Kanuru</a></li>
+    <li hidden data-issue="multispecialty"><a href="https://www.google.com/maps/search/?api=1&amp;query=multispecialty%20hospital%20near%20Kanuru%2C%20Vijayawada%20region%2C%20Andhra%20Pradesh">Search Google Maps for Multispecialty Care near Kanuru</a></li>
+  </ul>
+  <ul hidden class="area-search" data-area="poranki" aria-label="Google Maps search options">
+    <li hidden data-issue="cardiac"><a href="https://www.google.com/maps/search/?api=1&amp;query=cardiology%20hospital%20near%20Poranki%2C%20Vijayawada%20region%2C%20Andhra%20Pradesh">Search Google Maps for Heart / Cardiac near Poranki</a></li>
+    <li hidden data-issue="trauma"><a href="https://www.google.com/maps/search/?api=1&amp;query=hospital%20emergency%20trauma%20department%20near%20Poranki%2C%20Vijayawada%20region%2C%20Andhra%20Pradesh">Search Google Maps for Trauma / Accident near Poranki</a></li>
+    <li hidden data-issue="pediatric-maternity"><a href="https://www.google.com/maps/search/?api=1&amp;query=pediatric%20and%20maternity%20hospital%20near%20Poranki%2C%20Vijayawada%20region%2C%20Andhra%20Pradesh">Search Google Maps for Pediatric / Maternity near Poranki</a></li>
+    <li hidden data-issue="skin"><a href="https://www.google.com/maps/search/?api=1&amp;query=dermatology%20clinic%20near%20Poranki%2C%20Vijayawada%20region%2C%20Andhra%20Pradesh">Search Google Maps for Skin Care near Poranki</a></li>
+    <li hidden data-issue="multispecialty"><a href="https://www.google.com/maps/search/?api=1&amp;query=multispecialty%20hospital%20near%20Poranki%2C%20Vijayawada%20region%2C%20Andhra%20Pradesh">Search Google Maps for Multispecialty Care near Poranki</a></li>
+  </ul>
+  <ul hidden class="area-search" data-area="kankipadu" aria-label="Google Maps search options">
+    <li hidden data-issue="cardiac"><a href="https://www.google.com/maps/search/?api=1&amp;query=cardiology%20hospital%20near%20Kankipadu%2C%20Vijayawada%20region%2C%20Andhra%20Pradesh">Search Google Maps for Heart / Cardiac near Kankipadu</a></li>
+    <li hidden data-issue="trauma"><a href="https://www.google.com/maps/search/?api=1&amp;query=hospital%20emergency%20trauma%20department%20near%20Kankipadu%2C%20Vijayawada%20region%2C%20Andhra%20Pradesh">Search Google Maps for Trauma / Accident near Kankipadu</a></li>
+    <li hidden data-issue="pediatric-maternity"><a href="https://www.google.com/maps/search/?api=1&amp;query=pediatric%20and%20maternity%20hospital%20near%20Kankipadu%2C%20Vijayawada%20region%2C%20Andhra%20Pradesh">Search Google Maps for Pediatric / Maternity near Kankipadu</a></li>
+    <li hidden data-issue="general"><a href="https://www.google.com/maps/search/?api=1&amp;query=hospital%20emergency%20department%20near%20Kankipadu%2C%20Vijayawada%20region%2C%20Andhra%20Pradesh">Search Google Maps for General Emergency near Kankipadu</a></li>
+    <li hidden data-issue="dental"><a href="https://www.google.com/maps/search/?api=1&amp;query=dental%20clinic%20near%20Kankipadu%2C%20Vijayawada%20region%2C%20Andhra%20Pradesh">Search Google Maps for Dental Care near Kankipadu</a></li>
+    <li hidden data-issue="skin"><a href="https://www.google.com/maps/search/?api=1&amp;query=dermatology%20clinic%20near%20Kankipadu%2C%20Vijayawada%20region%2C%20Andhra%20Pradesh">Search Google Maps for Skin Care near Kankipadu</a></li>
+    <li hidden data-issue="multispecialty"><a href="https://www.google.com/maps/search/?api=1&amp;query=multispecialty%20hospital%20near%20Kankipadu%2C%20Vijayawada%20region%2C%20Andhra%20Pradesh">Search Google Maps for Multispecialty Care near Kankipadu</a></li>
+  </ul>
+  <ul hidden class="area-search" data-area="tulluru" aria-label="Google Maps search options">
+    <li hidden data-issue="cardiac"><a href="https://www.google.com/maps/search/?api=1&amp;query=cardiology%20hospital%20near%20Tulluru%2C%20Vijayawada%20region%2C%20Andhra%20Pradesh">Search Google Maps for Heart / Cardiac near Tulluru</a></li>
+    <li hidden data-issue="trauma"><a href="https://www.google.com/maps/search/?api=1&amp;query=hospital%20emergency%20trauma%20department%20near%20Tulluru%2C%20Vijayawada%20region%2C%20Andhra%20Pradesh">Search Google Maps for Trauma / Accident near Tulluru</a></li>
+    <li hidden data-issue="pediatric-maternity"><a href="https://www.google.com/maps/search/?api=1&amp;query=pediatric%20and%20maternity%20hospital%20near%20Tulluru%2C%20Vijayawada%20region%2C%20Andhra%20Pradesh">Search Google Maps for Pediatric / Maternity near Tulluru</a></li>
+    <li hidden data-issue="general"><a href="https://www.google.com/maps/search/?api=1&amp;query=hospital%20emergency%20department%20near%20Tulluru%2C%20Vijayawada%20region%2C%20Andhra%20Pradesh">Search Google Maps for General Emergency near Tulluru</a></li>
+    <li hidden data-issue="eye"><a href="https://www.google.com/maps/search/?api=1&amp;query=eye%20hospital%20near%20Tulluru%2C%20Vijayawada%20region%2C%20Andhra%20Pradesh">Search Google Maps for Eye Care near Tulluru</a></li>
+    <li hidden data-issue="dental"><a href="https://www.google.com/maps/search/?api=1&amp;query=dental%20clinic%20near%20Tulluru%2C%20Vijayawada%20region%2C%20Andhra%20Pradesh">Search Google Maps for Dental Care near Tulluru</a></li>
+    <li hidden data-issue="skin"><a href="https://www.google.com/maps/search/?api=1&amp;query=dermatology%20clinic%20near%20Tulluru%2C%20Vijayawada%20region%2C%20Andhra%20Pradesh">Search Google Maps for Skin Care near Tulluru</a></li>
+    <li hidden data-issue="multispecialty"><a href="https://www.google.com/maps/search/?api=1&amp;query=multispecialty%20hospital%20near%20Tulluru%2C%20Vijayawada%20region%2C%20Andhra%20Pradesh">Search Google Maps for Multispecialty Care near Tulluru</a></li>
+  </ul>
+  <ul hidden class="area-search" data-area="amaravati" aria-label="Google Maps search options">
+    <li hidden data-issue="cardiac"><a href="https://www.google.com/maps/search/?api=1&amp;query=cardiology%20hospital%20near%20Amaravati%2C%20Vijayawada%20region%2C%20Andhra%20Pradesh">Search Google Maps for Heart / Cardiac near Amaravati</a></li>
+    <li hidden data-issue="trauma"><a href="https://www.google.com/maps/search/?api=1&amp;query=hospital%20emergency%20trauma%20department%20near%20Amaravati%2C%20Vijayawada%20region%2C%20Andhra%20Pradesh">Search Google Maps for Trauma / Accident near Amaravati</a></li>
+    <li hidden data-issue="pediatric-maternity"><a href="https://www.google.com/maps/search/?api=1&amp;query=pediatric%20and%20maternity%20hospital%20near%20Amaravati%2C%20Vijayawada%20region%2C%20Andhra%20Pradesh">Search Google Maps for Pediatric / Maternity near Amaravati</a></li>
+    <li hidden data-issue="general"><a href="https://www.google.com/maps/search/?api=1&amp;query=hospital%20emergency%20department%20near%20Amaravati%2C%20Vijayawada%20region%2C%20Andhra%20Pradesh">Search Google Maps for General Emergency near Amaravati</a></li>
+    <li hidden data-issue="eye"><a href="https://www.google.com/maps/search/?api=1&amp;query=eye%20hospital%20near%20Amaravati%2C%20Vijayawada%20region%2C%20Andhra%20Pradesh">Search Google Maps for Eye Care near Amaravati</a></li>
+    <li hidden data-issue="dental"><a href="https://www.google.com/maps/search/?api=1&amp;query=dental%20clinic%20near%20Amaravati%2C%20Vijayawada%20region%2C%20Andhra%20Pradesh">Search Google Maps for Dental Care near Amaravati</a></li>
+    <li hidden data-issue="skin"><a href="https://www.google.com/maps/search/?api=1&amp;query=dermatology%20clinic%20near%20Amaravati%2C%20Vijayawada%20region%2C%20Andhra%20Pradesh">Search Google Maps for Skin Care near Amaravati</a></li>
+    <li hidden data-issue="multispecialty"><a href="https://www.google.com/maps/search/?api=1&amp;query=multispecialty%20hospital%20near%20Amaravati%2C%20Vijayawada%20region%2C%20Andhra%20Pradesh">Search Google Maps for Multispecialty Care near Amaravati</a></li>
+  </ul>
+  <ul hidden class="area-search" data-area="undavalli" aria-label="Google Maps search options">
+    <li hidden data-issue="cardiac"><a href="https://www.google.com/maps/search/?api=1&amp;query=cardiology%20hospital%20near%20Undavalli%2C%20Vijayawada%20region%2C%20Andhra%20Pradesh">Search Google Maps for Heart / Cardiac near Undavalli</a></li>
+    <li hidden data-issue="pediatric-maternity"><a href="https://www.google.com/maps/search/?api=1&amp;query=pediatric%20and%20maternity%20hospital%20near%20Undavalli%2C%20Vijayawada%20region%2C%20Andhra%20Pradesh">Search Google Maps for Pediatric / Maternity near Undavalli</a></li>
+    <li hidden data-issue="eye"><a href="https://www.google.com/maps/search/?api=1&amp;query=eye%20hospital%20near%20Undavalli%2C%20Vijayawada%20region%2C%20Andhra%20Pradesh">Search Google Maps for Eye Care near Undavalli</a></li>
+    <li hidden data-issue="dental"><a href="https://www.google.com/maps/search/?api=1&amp;query=dental%20clinic%20near%20Undavalli%2C%20Vijayawada%20region%2C%20Andhra%20Pradesh">Search Google Maps for Dental Care near Undavalli</a></li>
+    <li hidden data-issue="skin"><a href="https://www.google.com/maps/search/?api=1&amp;query=dermatology%20clinic%20near%20Undavalli%2C%20Vijayawada%20region%2C%20Andhra%20Pradesh">Search Google Maps for Skin Care near Undavalli</a></li>
+    <li hidden data-issue="multispecialty"><a href="https://www.google.com/maps/search/?api=1&amp;query=multispecialty%20hospital%20near%20Undavalli%2C%20Vijayawada%20region%2C%20Andhra%20Pradesh">Search Google Maps for Multispecialty Care near Undavalli</a></li>
+  </ul>
+  <ul hidden class="area-search" data-area="satyanarayana-puram" aria-label="Google Maps search options">
+    <li hidden data-issue="cardiac"><a href="https://www.google.com/maps/search/?api=1&amp;query=cardiology%20hospital%20near%20Satyanarayana%20Puram%2C%20Vijayawada%20region%2C%20Andhra%20Pradesh">Search Google Maps for Heart / Cardiac near Satyanarayana Puram</a></li>
+    <li hidden data-issue="trauma"><a href="https://www.google.com/maps/search/?api=1&amp;query=hospital%20emergency%20trauma%20department%20near%20Satyanarayana%20Puram%2C%20Vijayawada%20region%2C%20Andhra%20Pradesh">Search Google Maps for Trauma / Accident near Satyanarayana Puram</a></li>
+    <li hidden data-issue="pediatric-maternity"><a href="https://www.google.com/maps/search/?api=1&amp;query=pediatric%20and%20maternity%20hospital%20near%20Satyanarayana%20Puram%2C%20Vijayawada%20region%2C%20Andhra%20Pradesh">Search Google Maps for Pediatric / Maternity near Satyanarayana Puram</a></li>
+    <li hidden data-issue="general"><a href="https://www.google.com/maps/search/?api=1&amp;query=hospital%20emergency%20department%20near%20Satyanarayana%20Puram%2C%20Vijayawada%20region%2C%20Andhra%20Pradesh">Search Google Maps for General Emergency near Satyanarayana Puram</a></li>
+    <li hidden data-issue="eye"><a href="https://www.google.com/maps/search/?api=1&amp;query=eye%20hospital%20near%20Satyanarayana%20Puram%2C%20Vijayawada%20region%2C%20Andhra%20Pradesh">Search Google Maps for Eye Care near Satyanarayana Puram</a></li>
+    <li hidden data-issue="dental"><a href="https://www.google.com/maps/search/?api=1&amp;query=dental%20clinic%20near%20Satyanarayana%20Puram%2C%20Vijayawada%20region%2C%20Andhra%20Pradesh">Search Google Maps for Dental Care near Satyanarayana Puram</a></li>
+    <li hidden data-issue="skin"><a href="https://www.google.com/maps/search/?api=1&amp;query=dermatology%20clinic%20near%20Satyanarayana%20Puram%2C%20Vijayawada%20region%2C%20Andhra%20Pradesh">Search Google Maps for Skin Care near Satyanarayana Puram</a></li>
+  </ul>
+  <ul hidden class="area-search" data-area="one-town" aria-label="Google Maps search options">
+    <li hidden data-issue="cardiac"><a href="https://www.google.com/maps/search/?api=1&amp;query=cardiology%20hospital%20near%20One%20Town%2C%20Vijayawada%20region%2C%20Andhra%20Pradesh">Search Google Maps for Heart / Cardiac near One Town</a></li>
+    <li hidden data-issue="trauma"><a href="https://www.google.com/maps/search/?api=1&amp;query=hospital%20emergency%20trauma%20department%20near%20One%20Town%2C%20Vijayawada%20region%2C%20Andhra%20Pradesh">Search Google Maps for Trauma / Accident near One Town</a></li>
+    <li hidden data-issue="pediatric-maternity"><a href="https://www.google.com/maps/search/?api=1&amp;query=pediatric%20and%20maternity%20hospital%20near%20One%20Town%2C%20Vijayawada%20region%2C%20Andhra%20Pradesh">Search Google Maps for Pediatric / Maternity near One Town</a></li>
+    <li hidden data-issue="general"><a href="https://www.google.com/maps/search/?api=1&amp;query=hospital%20emergency%20department%20near%20One%20Town%2C%20Vijayawada%20region%2C%20Andhra%20Pradesh">Search Google Maps for General Emergency near One Town</a></li>
+    <li hidden data-issue="dental"><a href="https://www.google.com/maps/search/?api=1&amp;query=dental%20clinic%20near%20One%20Town%2C%20Vijayawada%20region%2C%20Andhra%20Pradesh">Search Google Maps for Dental Care near One Town</a></li>
+    <li hidden data-issue="skin"><a href="https://www.google.com/maps/search/?api=1&amp;query=dermatology%20clinic%20near%20One%20Town%2C%20Vijayawada%20region%2C%20Andhra%20Pradesh">Search Google Maps for Skin Care near One Town</a></li>
+    <li hidden data-issue="multispecialty"><a href="https://www.google.com/maps/search/?api=1&amp;query=multispecialty%20hospital%20near%20One%20Town%2C%20Vijayawada%20region%2C%20Andhra%20Pradesh">Search Google Maps for Multispecialty Care near One Town</a></li>
+  </ul>
+  <ul hidden class="area-search" data-area="bhavanipuram" aria-label="Google Maps search options">
+    <li hidden data-issue="cardiac"><a href="https://www.google.com/maps/search/?api=1&amp;query=cardiology%20hospital%20near%20Bhavanipuram%2C%20Vijayawada%20region%2C%20Andhra%20Pradesh">Search Google Maps for Heart / Cardiac near Bhavanipuram</a></li>
+    <li hidden data-issue="trauma"><a href="https://www.google.com/maps/search/?api=1&amp;query=hospital%20emergency%20trauma%20department%20near%20Bhavanipuram%2C%20Vijayawada%20region%2C%20Andhra%20Pradesh">Search Google Maps for Trauma / Accident near Bhavanipuram</a></li>
+    <li hidden data-issue="pediatric-maternity"><a href="https://www.google.com/maps/search/?api=1&amp;query=pediatric%20and%20maternity%20hospital%20near%20Bhavanipuram%2C%20Vijayawada%20region%2C%20Andhra%20Pradesh">Search Google Maps for Pediatric / Maternity near Bhavanipuram</a></li>
+    <li hidden data-issue="general"><a href="https://www.google.com/maps/search/?api=1&amp;query=hospital%20emergency%20department%20near%20Bhavanipuram%2C%20Vijayawada%20region%2C%20Andhra%20Pradesh">Search Google Maps for General Emergency near Bhavanipuram</a></li>
+    <li hidden data-issue="eye"><a href="https://www.google.com/maps/search/?api=1&amp;query=eye%20hospital%20near%20Bhavanipuram%2C%20Vijayawada%20region%2C%20Andhra%20Pradesh">Search Google Maps for Eye Care near Bhavanipuram</a></li>
+    <li hidden data-issue="dental"><a href="https://www.google.com/maps/search/?api=1&amp;query=dental%20clinic%20near%20Bhavanipuram%2C%20Vijayawada%20region%2C%20Andhra%20Pradesh">Search Google Maps for Dental Care near Bhavanipuram</a></li>
+    <li hidden data-issue="skin"><a href="https://www.google.com/maps/search/?api=1&amp;query=dermatology%20clinic%20near%20Bhavanipuram%2C%20Vijayawada%20region%2C%20Andhra%20Pradesh">Search Google Maps for Skin Care near Bhavanipuram</a></li>
+    <li hidden data-issue="multispecialty"><a href="https://www.google.com/maps/search/?api=1&amp;query=multispecialty%20hospital%20near%20Bhavanipuram%2C%20Vijayawada%20region%2C%20Andhra%20Pradesh">Search Google Maps for Multispecialty Care near Bhavanipuram</a></li>
+  </ul>
+</div>
+</section>
+        </main>
+    </body>
+</html>

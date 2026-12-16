@@ -1,0 +1,17 @@
+:root{
+    --page-background: #f4f7fb;
+    :root {
+  --page-background: #f4f7fb;
+  --page-padding: 16px;
+}
+
+body {
+  background-color: var(--page-background);
+  font-family: system-ui, sans-serif;
+}
+
+header,
+main {
+  padding: var(--page-padding);
+}
+}
